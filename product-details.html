@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="image/logo/bitgit-fav.png">
+    <title>Bitgit - E-commerce</title>
+    <!-- bootstrap css -->
+    <link rel="stylesheet" href="css/bootstrap/bootstrap.min.css">
+    <!-- fontawesome css -->
+    <link rel="stylesheet" href="css/fontawesome/all.min.css">
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="css/swiper/swiper-bundle.min.css" />
+    <!-- main css -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- responsive css -->
+    <link rel="stylesheet" href="css/responsive.css">
+
+
+
+</head>
+<body>
+    <div class="topbar">
+        <div class="left-topbar">
+            <p><i class="fa-solid fa-headset"></i> Monday-Friday(9am-9pm)</p>
+        </div>
+        <div class="right-topbar">
+            <a href=""><i class="fa-regular fa-heart"></i> Wishlist</a>
+            <a href=""><i class="fa-solid fa-code-compare"></i> Compare</a>
+            <div class="dropdown">
+                <a href="#" id="currencyDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">USD <i class="fa-solid fa-chevron-down"></i></a>
+                <div class="dropdown-menu" aria-labelledby="currencyDropdown">
+                    <a class="dropdown-item" href="#" data-currency="USD">USD</a>
+                    <a class="dropdown-item" href="#" data-currency="EUR">EUR</a>
+                    <a class="dropdown-item" href="#" data-currency="GBP">GBP</a>
+                </div>
+            </div>
+            <div class="dropdown">
+                <a href="#" id="languageDropdown" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">English <i class="fa-solid fa-chevron-down"></i></a>
+                <div class="dropdown-menu" aria-labelledby="languageDropdown">
+                    <a class="dropdown-item" href="#" data-lang="English">English</a>
+                    <a class="dropdown-item" href="#" data-lang="French">French</a>
+                    <a class="dropdown-item" href="#" data-lang="Hindi">Hindi</a>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    
+
+    <div class="logo-bar">
+        
+        <div class="logo">
+           <a href=""><img src="image/logo/bitgit.png" alt=""></a>
+        </div>
+        <div class="menu-bar">
+            <a href="">Home</a>
+            <a href="">Catalog</a>
+            <a href="">About</a>
+            <a href="">Documentation</a>
+            <a href="">Blog</a>
+            <a href="">Contact</a>
+        </div>
+        <div class="cart-bar">
+            <button type="button" id="search-button" aria-label="Search">
+                <i class="fa fa-search"></i>
+            </button>
+            <div class="bag-count">
+                <a class="account" href=""><i class="fa-solid fa-bag-shopping"></i></a>
+                <p class="count">7</p>
+            </div>
+            <a class="cart" href=""><i class="fa fa-user"></i></a>
+            <button id="fabars"><i class="fa-solid fa-bars" ></i></button>
+        </div>
+    </div>
+
+
+
+    <div class="absulate-search" id="search-bar" >
+        <form action="" method="GET"  >
+            <input type="search" name="query" class="form_shadow" placeholder="Search product..." aria-label="Search Product">
+            <button type="submit" aria-label="Search">
+                <i class="fa fa-search"></i>
+            </button>
+        </form>
+    </div>
+
+    <div class="absulate-category">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Catalog</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact</a></li>
+        
+            
+        </ul>
+    </div>
+   
+
+  
+	<!-- Product Details -->
+
+    <div class="product_viewer">
+			
+        <div class="view_section">
+            <div class="product_view">
+                <div class="xzoom-container">
+                    <img
+                        src="image/product/digital_04.jpg"
+                        class="xzoom"
+                        xoriginal="image/product/digital_04.jpg"
+                    />
+                    <div class="xzoom-thumbs">
+                        <a href="image/product/digital_04.jpg">
+                            <img
+                                class="xzoom-gallery"
+                                src="image/product/digital_04.jpg"
+                                xpreview="image/product/digital_04.jpg"
+                            />
+                        </a>
+                        <a href="image/product/matrix 3.png">
+                            <img
+                                class="xzoom-gallery"
+                                src="image/product/matrix 3.png"
+                                xpreview="image/product/matrix 3.png"
+                            />
+                        </a>
+                        <a href="image/product/matrix 3.png">
+                            <img
+                                class="xzoom-gallery"
+                                src="image/product/matrix 3.png"
+                                xpreview="image/product/matrix 3.png"
+                            />
+                        </a>
+                        <a href="image/product/digital_13.jpg">
+                            <img
+                                class="xzoom-gallery"
+                                src="image/product/digital_13.jpg"
+                                xpreview="image/product/digital_13.jpg"
+                            />
+                        </a>
+                        <a href="image/product/digital_14.jpg">
+                            <img
+                                class="xzoom-gallery"
+                                src="image/product/digital_14.jpg"
+                                xpreview="image/product/digital_14.jpg"
+                            />
+                        </a>
+                        
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="product-info-delivery">
+                <div class="product_info">
+                    <div class="product_name">
+                        <h1>Ladies Stylish Russian Green Organza Saree By ELA ALI</h1>
+                    </div>
+                    <div class="product_brand">
+                        <p>Brands: <span>Levis</span></p>
+                    </div>
+                    <div class="rating_view">
+                        <span class="fa fa-star checked"></span>
+                        <span class="fa fa-star checked"></span>
+                        <span class="fa fa-star checked"></span>
+                        <span class="fa fa-star"></span>
+                        <span class="fa fa-star"></span>
+                        <a href="#" class="count-review">(05 review)</a>
+                    </div>
+                    <div class="product_price">
+                        <p class="price">Price: <del> $120 </del> <span>$100</span></p>
+                    </div>
+                    <div class="in_stock">
+                        <h6><i class="fa-regular fa-square-check"></i> In Stock</h6>
+                    </div>
+                    
+
+                    <div class="count_quantity">
+                        <h6>Quantity:</h6>
+                        <form id="myform" method="POST" class="quantity" action="#">
+                            <input
+                                type="button"
+                                value="-"
+                                class="qtyminus minus"
+                                field="quantity"
+                            />
+                            <input type="text" name="quantity" value="0" class="qty" />
+                            <input
+                                type="button"
+                                value="+"
+                                class="qtyplus plus"
+                                field="quantity"
+                            />
+                        </form>
+                    </div>
+                    <div class="color_size">
+                        <div class="product_color">
+                            <label for="product_label">Color: </label>
+
+                            <select
+                                id="color_category"
+                                class="form-control form_shadow form-select"
+                            >
+                                <option selected>Yellow</option>
+                                <option>Red</option>
+                                <option>Gray</option>
+                                <option>Green</option>
+                            </select>
+                        </div>
+                        <div class="product_size">
+                            <label for="size_label">Size: </label>
+
+                            <select
+                                id="size_category"
+                                class="form-control form_shadow form-select"
+                            >
+                                <option selected>M</option>
+                                <option>L</option>
+                                <option>XL</option>
+                                <option>XXL</option>
+                            </select>
+                        </div>
+                        </div>
+                    <div class="wish_compare">
+                        <a href="" class="wishlist"
+                            ><i class="fa-solid fa-heart"></i> Wishlist</a
+                        >
+                        <a href="" class="compare"
+                            ><i class="fa-solid fa-code-compare"></i> Compare</a
+                        >
+                    </div>
+
+                    <div class="product_cart">
+                        <a href="" class="add_cart"
+                            ><i class="fa-solid fa-cart-plus"></i>Add Cart</a
+                        >
+                    </div>
+
+                    <div class="share_link">
+                        <p>Share Via:</p>
+                        <a href=""><i class="fa-brands fa-facebook"></i></a>
+                        <a href=""><i class="fa-brands fa-facebook-messenger"></i></a>
+                        <a href=""><i class="fa-brands fa-instagram"></i></a>
+                        <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href=""><i class="fa-solid fa-share-nodes"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+    
+    <div class="product_tab">
+        <ul class="tabs">
+            <li class="tab-link current" data-tab="tab-1">Description</li>
+            <li class="tab-link" data-tab="tab-2">Video</li>
+            <li class="tab-link" data-tab="tab-3">Review</li>
+        </ul> 
+
+        <div id="tab-1" class="tab-content current">
+            <p>
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Repellat praesentium quae ipsam eveniet sequi id. Iure excepturi voluptatibus iusto saepe eveniet mollitia explicabo quasi odio, minima delectus deserunt quos maiores!
+            </p>
+        </div>
+        <div id="tab-2" class="tab-content">
+            <iframe
+                width="100%"
+                height="500px"
+                src="https://www.youtube.com/embed/KyvUjIwHb7I"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen
+            ></iframe>
+        </div>
+        <div id="tab-3" class="tab-content">
+            <div class="rating-review-item">
+                <div class="left-rating">
+                    <div class="star-rating">
+                        <h3>4.3</h3>
+                        <i class="fas fa-star"></i>
+                        <span class="icon icon-rating-star"></span>
+                    </div>
+                    <div class="number-rating">
+                        <span>1,572 Ratings &</span>
+                        <span>245 Reviews</span>
+                    </div>
+                </div>
+
+                <div class="right-rating">
+                    <ul class="order-list">
+                        <li>
+                            <div class="star-value">
+                                <h5>5</h5>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="progress">
+                                <div
+                                    class="progress-bar bg-success"
+                                    role="progressbar"
+                                    style="width: 90%"
+                                    aria-valuenow="90"
+                                    aria-valuemin="0"
+                                    aria-valuemax="100"
+                                ></div>
+                            </div>
+                            <div class="rating-hit">914</div>
+                        </li>
+                        <li>
+                            <div class="star-value">
+                                <h5>4</h5>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="progress">
+                                <div
+                                    class="progress-bar bg-success"
+                                    role="progressbar"
+                                    style="width: 50%"
+                                    aria-valuenow="50"
+                                    aria-valuemin="0"
+                                    aria-valuemax="100"
+                                ></div>
+                            </div>
+                            <div class="rating-hit">209</div>
+                        </li>
+                        <li>
+                            <div class="star-value">
+                                <h5>3</h5>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="progress">
+                                <div
+                                    class="progress-bar bg-success"
+                                    role="progressbar"
+                                    style="width: 40%"
+                                    aria-valuenow="40"
+                                    aria-valuemin="0"
+                                    aria-valuemax="100"
+                                ></div>
+                            </div>
+                            <div class="rating-hit">209</div>
+                        </li>
+                        
+                        <li>
+                            <div class="star-value">
+                                <h5>2</h5>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="progress">
+                                <div
+                                    class="progress-bar bg-success"
+                                    role="progressbar"
+                                    style="width: 30%"
+                                    aria-valuenow="30"
+                                    aria-valuemin="0"
+                                    aria-valuemax="100"
+                                ></div>
+                            </div>
+                            <div class="rating-hit">50</div>
+                        </li>
+                        <li>
+                            <div class="star-value">
+                                <h5>1</h5>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <div class="progress">
+                                <div
+                                    class="progress-bar bg-success"
+                                    role="progressbar"
+                                    style="width: 10%"
+                                    aria-valuenow="10"
+                                    aria-valuemin="0"
+                                    aria-valuemax="100"
+                                ></div>
+                            </div>
+                            <div class="rating-hit">19</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="review_submit">
+                    <img src="image/user_pic/profile.jpg" />
+
+                    <div class="comment-box">
+                        <h6>Add a review</h6>
+                        <div class="rating">
+                            <input type="radio" name="rating" value="5" id="5" /><label
+                                for="5"
+                                >☆</label
+                            >
+                            <input type="radio" name="rating" value="4" id="4" /><label
+                                for="4"
+                                >☆</label
+                            >
+                            <input type="radio" name="rating" value="3" id="3" /><label
+                                for="3"
+                                >☆</label
+                            >
+                            <input type="radio" name="rating" value="2" id="2" /><label
+                                for="2"
+                                >☆</label
+                            >
+                            <input type="radio" name="rating" value="1" id="1" /><label
+                                for="1"
+                                >☆</label
+                            >
+                        </div>
+                        <div class="comment-area">
+                            <textarea
+                                class="form-control form_shadow"
+                                placeholder="Write your product think?"
+                            ></textarea>
+                            <a class="submit_btn" type="submit">Submit</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="review_section">
+                <h6>Customer Reviews (71)</h6>
+                <div class="customer_review">
+                    <img src="image/user_pic/profile.jpg" alt="" />
+                    <div class="name_review">
+                        <div class="user-star">
+                            <p class="user_name">Max Tom</p>
+                            <div class="give_review">
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star checked"></span>
+                                <span class="fa fa-star"></span>
+                                <span class="fa fa-star"></span>
+                            </div>
+                        </div>
+
+                        <p class="user_comment">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus praesentium?
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Product Details -->
+
+    <div class="similar-product">            
+        <div class="title-view  d-flex justify-content-between">
+            <p class="name">Similar Product </p>
+            <a class="view" href="">View All</a>
+        </div>
+     <div class="similar-product-section swiper mySimilarr">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide">
+            <div class="similar-product-item">
+                <a href="">
+                    <img class="prod-img" src="image/product/special_product_1.jpg" alt="">
+                    <p class="product-name">Digital product</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <div class="price-discount">
+                        <p class="product-price">$23</p>
+                        <p class="product-discount"><del>$23</del></p>
+                    </div>
+                    <div class="add-cart">
+                        <a href="">Add Cart</a>
+                    </div>
+                </a>
+                <a class="add-wish" href=""><i class="fa-regular fa-heart"></i></a>
+                <p class="discount-label">-25%</p>
+            </div>
+            <div class="similar-product-item">
+                <a href="">
+                    <img class="prod-img" src="image/product/special_product_2.jpg" alt="">
+                    <p class="product-name">Digital product</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <div class="price-discount">
+                        <p class="product-price">$23</p>
+                        <!-- <p class="product-discount"><del>$23</del></p> -->
+                    </div>
+                    <div class="add-cart">
+                        <a href="">Add Cart</a>
+                    </div>
+                </a>
+                <a class="add-wish" href=""><i class="fa-regular fa-heart"></i></a>
+                <!-- <p class="discount-label">-25%</p> -->
+            </div>
+        
+            <div class="similar-product-item">
+                <a href="">
+                    <img class="prod-img" src="image/product/special_product_3.jpg" alt="">
+                    <p class="product-name">Digital product</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <div class="price-discount">
+                        <p class="product-price">$23</p>
+                        <p class="product-discount"><del>$23</del></p>
+                    </div>
+                    <div class="add-cart">
+                        <a href="">Add Cart</a>
+                    </div>
+                </a>
+                <a class="add-wish" href=""><i class="fa-regular fa-heart"></i></a>
+                <p class="discount-label">-25%</p>
+            </div>
+            <div class="similar-product-item">
+                <a href="">
+                    <img class="prod-img" src="image/product/special_product_4.jpg" alt="">
+                    <p class="product-name">Digital product</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <div class="price-discount">
+                        <p class="product-price">$23</p>
+                        <p class="product-discount"><del>$23</del></p>
+                    </div>
+                    <div class="add-cart">
+                        <a href="">Add Cart</a>
+                    </div>
+                </a>
+                <a class="add-wish" href=""><i class="fa-regular fa-heart"></i></a>
+                <p class="discount-label">-25%</p>
+            </div>
+            <div class="similar-product-item">
+                <a href="">
+                    <img class="prod-img" src="image/product/special_product_3.jpg" alt="">
+                    <p class="product-name">Digital product</p>
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <div class="price-discount">
+                        <p class="product-price">$23</p>
+                        <p class="product-discount"><del>$23</del></p>
+                    </div>
+                    <div class="add-cart">
+                        <a href="">Add Cart</a>
+                    </div>
+                </a>
+                <a class="add-wish" href=""><i class="fa-regular fa-heart"></i></a>
+                <p class="discount-label">-25%</p>
+            </div>
+        </div>
+        </div>
+       
+    </div>
+   
+     </div>
+
+
+
+    
+    
+    
+
+<div class="subscriber mt-3">
+    <div class="subscriber-section">
+        <p class="sub-title">Subscriber to</p>
+        <h5 class="title">Our Newsletter</h5>
+        <p class="short-note">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quo, ea.</p>
+        <form action="" method="">
+            <input type="text" name="" class="form_shadow" placeholder="Subscribe for new product..." aria-label="subscriber">
+            <button type="submit" aria-label="subscriber">
+                <i class="fa-regular fa-paper-plane"></i>
+            </button>
+        </form>
+
+    </div>
+</div>
+
+
+
+
+
+<!-- Footer -->
+		<!-- data-aos="fade-up" data-aos-duration="2000" -->
+		<div class="footer">
+			<div class="footer_about">
+				<img src="image/logo/bitgit.png" alt="matrix" />
+				<p class="footer_about_description">
+					We are services provide startup, Small Business, Medium Business or
+					Any Type of E-commerce Business. 
+				</p>
+
+				<p class="footer_location">
+					<i class="fa-solid fa-location-pin"></i> 12 Park view, New York, USA
+				</p>
+
+				<p class="footer_phone">
+					<i class="fas fa-phone"></i> 561-555-7689
+				</p>
+				<p class="footer_email">
+					<i class="far fa-envelope"></i> themeadcart@gmail.com
+				</p>
+               
+			</div>
+
+			<div class="usefull_link">
+				<h5>Usefull Link</h5>
+				<ul class="link" style="padding-left: 0">
+					<li>
+						<a href="index.html"
+							>Home</a
+						>
+					</li>
+					<li>
+						<a href="about.html"
+							>About</a
+						>
+					</li>
+
+					<li>
+						<a href="">Security</a>
+					</li>
+					
+				</ul>
+			</div>
+			<div class="important_link">
+				<h5>Important Link</h5>
+				<ul class="link" style="padding-left: 0">
+					<li>
+						<a href="services.html"
+							>Web Design</a
+						>
+					</li>
+					<li>
+						<a href="services.html"
+							>Web Development</a
+						>
+					</li>
+					<li>
+						<a href="ecommerce.html"
+							>E-Commerce</a
+						>
+					</li>
+					
+				</ul>
+			</div>
+			<div class="usefull_link">
+				<h5>Quick Link</h5>
+				<ul class="link" style="padding-left: 0">
+					<li>
+						<a href="services.html"
+							>Custom</a
+						>
+					</li>
+					<li>
+						<a href="services.html"
+							>Logo Design</a
+						>
+					</li>
+					<li>
+						<a href="services.html"
+							>Seo</a
+						>
+					</li>
+					
+				</ul>
+			</div>
+		</div>
+		<div class="footer_copyright mb-0">
+			<h6>&copy; Copyright 2025 <span><a href="https://www.themeadcart.com/" target="_blank" >ThemeAdcart</a></span>. All Rights Reserved</h6>
+		</div>
+
+
+   <!-- bootstrap js -->
+   <script src="js/bootstrap/bootstrap.min.js"></script>
+   <!-- fontawesome js -->
+   <script src="js/fontawesome/all.min.js"></script>
+   <!-- jquery -->
+   <script src="js/jquery/jquery.min.js"></script>
+   <!-- zoom -->
+   <script src="js/zoom/jquery.js"></script>
+   <script src="js/zoom/zoom.js"></script>
+   <script src="js/zoom/script.js"></script>
+   <!-- Swiper JS -->
+   <script src="js/swiper/swiper-bundle.min.js"></script>
+   <!-- main js -->
+   <script src="js/main.js"></script>
+    
+</body>
+</html>
